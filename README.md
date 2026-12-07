@@ -17,10 +17,10 @@ ScholarSync is a simple student planner that helps users stay organized by track
 -[x] Clone and run 
 -[x] Modify design for scholarSync
 -[x] Add assignment tracker
--[] Add to-do list
--[] Add notes feature
--[] Add study time
--[] Test application
+-[x] Add to-do list
+-[x] Add notes feature
+-[x] Add study time
+-[x] Test application
 
 ## Related Repository
 This Project is inspired by an existing GitHub repository used as a refrence for functionality and structure.
